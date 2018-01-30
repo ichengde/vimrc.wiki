@@ -1,4 +1,4 @@
-# vim常用操作简明教程
+# vim common operating concise tutorial
 
 * 在vim里面切到另一个文件
 * 打开vim后输入 :e 文件名 可以跳到另一个文件
